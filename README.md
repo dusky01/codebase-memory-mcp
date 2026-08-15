@@ -816,3 +816,7 @@ Scan links for every release are also included in the GitHub Release notes autom
 ## License
 
 MIT
+
+## Acknowledgments
+
+Claude (Anthropic), via the Claude Max plan, assisted in building this project.
